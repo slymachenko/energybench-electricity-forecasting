@@ -1,0 +1,18 @@
+# general
+/data/
+/local/
+/logs/
+/outputs/
+/.env
+
+# packages
+__pycache__/
+*.egg-info/
+*.pytest_cache/
+
+# environments
+envs/
+.venv
+
+# workspace settings
+.vscode
