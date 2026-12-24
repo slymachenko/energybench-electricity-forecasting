@@ -13,5 +13,8 @@ dynamic = ["dependencies"]
 [tool.setuptools.dynamic]
 dependencies = { file = ["requirements.txt"] }
 
+[project.optional-dependencies]
+dev = ["ipykernel"]
+
 [tool.setuptools.packages.find]
 where = ["src"]
