@@ -4,6 +4,7 @@
 /logs/
 /outputs/
 /.env
+/results/
 
 # packages
 __pycache__/
