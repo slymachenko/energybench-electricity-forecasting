@@ -3,18 +3,17 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "energybench_forecast"
+name = "ebforecast"
 version = "0.1.0"
-description = "EnergyBench Reproducible Forecasting Pipeline"
+description = "Day-ahead price, load, wind and solar forecasting for Belgium (EnergyBench setting)"
 readme = "README.md"
-requires-python = ">=3.10"
-dynamic = ["dependencies"]
-
+requires-python = ">=3.11"
 [tool.setuptools.dynamic]
 dependencies = { file = ["requirements.txt"] }
 
 [project.optional-dependencies]
-dev = ["ipykernel"]
+notebooks = ["jupyterlab", "ipython"]
+dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

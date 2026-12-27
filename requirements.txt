@@ -2,6 +2,6 @@ pandas
 numpy
 plotly
 scikit-learn
-lightgbm
+matplotlib
 requests
 scipy
